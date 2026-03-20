@@ -1,0 +1,13 @@
+Team,Playoff_Wins,Playoff_Losses,Playoff_Games,Deepest_Round,First_Playoff_Round,First_Playoff_Score,Bye?,Abbreviation,Year,Rested_3+,Rested_QB,Double_Bye
+New England Patriots,3,0,3,SuperBowl,Division,41-28,Y,NE,2018,N,N,N
+Los Angeles Rams,2,1,3,SuperBowl,Division,30-22,Y,LAR,2018,N,N,N
+Dallas Cowboys,1,1,2,Division,WildCard,24-22,N,DAL,2018,N,N,N
+Indianapolis Colts,1,1,2,Division,WildCard,21-7,N,IND,2018,N,N,N
+Kansas City Chiefs,1,1,2,ConfChamp,Division,31-13,Y,KC,2018,N,N,N
+Los Angeles Chargers,1,1,2,Division,WildCard,23-17,N,LAC,2018,N,N,N
+New Orleans Saints,1,1,2,ConfChamp,Division,20-14,Y,NO,2018,N,N,N
+Philadelphia Eagles,1,1,2,Division,WildCard,16-15,N,PHI,2018,N,N,N
+Baltimore Ravens,0,1,1,WildCard,WildCard,17-23,N,BAL,2018,N,N,N
+Chicago Bears,0,1,1,WildCard,WildCard,15-16,N,CHI,2018,N,N,N
+Houston Texans,0,1,1,WildCard,WildCard,7-21,N,HOU,2018,N,N,N
+Seattle Seahawks,0,1,1,WildCard,WildCard,22-24,N,SEA,2018,N,N,N

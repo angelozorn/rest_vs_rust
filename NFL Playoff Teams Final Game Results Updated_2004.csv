@@ -1,0 +1,13 @@
+Team,Playoff_Wins,Playoff_Losses,Playoff_Games,Deepest_Round,First_Playoff_Round,First_Playoff_Score,Bye?,Abbreviation,Year,Rested_3+,Rested_QB,Double_Bye
+New England Patriots,3,0,3,SuperBowl,Division,20-3,Y,NE,2004,N,N,N
+Philadelphia Eagles,2,1,3,SuperBowl,Division,27-14,Y,PHI,2004,N,N,N
+Atlanta Falcons,1,1,2,ConfChamp,Division,47-17,Y,ATL,2004,N,N,N
+Indianapolis Colts,1,1,2,Division,WildCard,49-24,N,IND,2004,N,N,N
+Minnesota Vikings,1,1,2,Division,WildCard,31-17,N,MIN,2004,N,N,N
+New York Jets,1,1,2,Division,WildCard,20-17,N,NYJ,2004,N,N,N
+Pittsburgh Steelers,1,1,2,ConfChamp,Division,20-17,Y,PIT,2004,N,N,N
+St. Louis Rams,1,1,2,Division,WildCard,27-20,N,SL,2004,N,N,N
+Denver Broncos,0,1,1,WildCard,WildCard,24-49,N,DEN,2004,N,N,N
+Green Bay Packers,0,1,1,WildCard,WildCard,17-31,N,GB,2004,N,N,N
+San Diego Chargers,0,1,1,WildCard,WildCard,17-20,N,SD,2004,N,N,N
+Seattle Seahawks,0,1,1,WildCard,WildCard,20-27,N,SEA,2004,N,N,N

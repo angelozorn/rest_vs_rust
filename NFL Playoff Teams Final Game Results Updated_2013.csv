@@ -1,0 +1,13 @@
+Team,Playoff_Wins,Playoff_Losses,Playoff_Games,Deepest_Round,First_Playoff_Round,First_Playoff_Score,Bye?,Abbreviation,Year,Rested_3+,Rested_QB,Double_Bye
+Seattle Seahawks,3,0,3,SuperBowl,Division,23-15,Y,SEA,2013,N,N,N
+Denver Broncos,2,1,3,SuperBowl,Division,24-17,Y,DEN,2013,N,N,N
+San Francisco 49ers,2,1,3,ConfChamp,WildCard,23-20,N,SF,2013,N,N,N
+Indianapolis Colts,1,1,2,Division,WildCard,45-44,N,IND,2013,N,N,N
+New England Patriots,1,1,2,ConfChamp,Division,43-22,Y,NE,2013,N,N,N
+New Orleans Saints,1,1,2,Division,WildCard,26-24,N,NO,2013,N,N,N
+San Diego Chargers,1,1,2,Division,WildCard,27-10,N,SD,2013,N,N,N
+Carolina Panthers,0,1,1,Division,Division,10-23,Y,CAR,2013,N,N,N
+Cincinnati Bengals,0,1,1,WildCard,WildCard,10-27,N,CIN,2013,N,N,N
+Green Bay Packers,0,1,1,WildCard,WildCard,20-23,N,GB,2013,N,N,N
+Kansas City Chiefs,0,1,1,WildCard,WildCard,44-45,N,KC,2013,N,N,N
+Philadelphia Eagles,0,1,1,WildCard,WildCard,24-26,N,PHI,2013,N,N,N

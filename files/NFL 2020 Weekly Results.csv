@@ -1,0 +1,270 @@
+,Week,Winner/tie,Loser/tie,PtsW,PtsL
+0,1,Kansas City Chiefs,Houston Texans,34,20
+1,1,Seattle Seahawks,Atlanta Falcons,38,25
+2,1,Buffalo Bills,New York Jets,27,17
+3,1,Las Vegas Raiders,Carolina Panthers,34,30
+4,1,Chicago Bears,Detroit Lions,27,23
+5,1,Baltimore Ravens,Cleveland Browns,38,6
+6,1,Jacksonville Jaguars,Indianapolis Colts,27,20
+7,1,Green Bay Packers,Minnesota Vikings,43,34
+8,1,New England Patriots,Miami Dolphins,21,11
+9,1,Washington Football Team,Philadelphia Eagles,27,17
+10,1,Los Angeles Chargers,Cincinnati Bengals,16,13
+11,1,Arizona Cardinals,San Francisco 49ers,24,20
+12,1,New Orleans Saints,Tampa Bay Buccaneers,34,23
+13,1,Los Angeles Rams,Dallas Cowboys,20,17
+14,1,Pittsburgh Steelers,New York Giants,26,16
+15,1,Tennessee Titans,Denver Broncos,16,14
+16,2,Cleveland Browns,Cincinnati Bengals,35,30
+17,2,Dallas Cowboys,Atlanta Falcons,40,39
+18,2,Buffalo Bills,Miami Dolphins,31,28
+19,2,Tampa Bay Buccaneers,Carolina Panthers,31,17
+20,2,Chicago Bears,New York Giants,17,13
+21,2,Indianapolis Colts,Minnesota Vikings,28,11
+22,2,Pittsburgh Steelers,Denver Broncos,26,21
+23,2,Green Bay Packers,Detroit Lions,42,21
+24,2,Tennessee Titans,Jacksonville Jaguars,33,30
+25,2,San Francisco 49ers,New York Jets,31,13
+26,2,Los Angeles Rams,Philadelphia Eagles,37,19
+27,2,Arizona Cardinals,Washington Football Team,30,15
+28,2,Baltimore Ravens,Houston Texans,33,16
+29,2,Kansas City Chiefs,Los Angeles Chargers,23,20
+30,2,Seattle Seahawks,New England Patriots,35,30
+31,2,Las Vegas Raiders,New Orleans Saints,34,24
+32,3,Miami Dolphins,Jacksonville Jaguars,31,13
+33,3,Chicago Bears,Atlanta Falcons,30,26
+34,3,Buffalo Bills,Los Angeles Rams,35,32
+35,3,Philadelphia Eagles,Cincinnati Bengals,23,23
+36,3,Cleveland Browns,Washington Football Team,34,20
+37,3,Pittsburgh Steelers,Houston Texans,28,21
+38,3,Tennessee Titans,Minnesota Vikings,31,30
+39,3,New England Patriots,Las Vegas Raiders,36,20
+40,3,San Francisco 49ers,New York Giants,36,9
+41,3,Carolina Panthers,Los Angeles Chargers,21,16
+42,3,Indianapolis Colts,New York Jets,36,7
+43,3,Detroit Lions,Arizona Cardinals,26,23
+44,3,Seattle Seahawks,Dallas Cowboys,38,31
+45,3,Tampa Bay Buccaneers,Denver Broncos,28,10
+46,3,Green Bay Packers,New Orleans Saints,37,30
+47,3,Kansas City Chiefs,Baltimore Ravens,34,20
+48,4,Denver Broncos,New York Jets,37,28
+49,4,Carolina Panthers,Arizona Cardinals,31,21
+50,4,Indianapolis Colts,Chicago Bears,19,11
+51,4,Cincinnati Bengals,Jacksonville Jaguars,33,25
+52,4,Cleveland Browns,Dallas Cowboys,49,38
+53,4,New Orleans Saints,Detroit Lions,35,29
+54,4,Minnesota Vikings,Houston Texans,31,23
+55,4,Seattle Seahawks,Miami Dolphins,31,23
+56,4,Baltimore Ravens,Washington Football Team,31,17
+57,4,Tampa Bay Buccaneers,Los Angeles Chargers,38,31
+58,4,Los Angeles Rams,New York Giants,17,9
+59,4,Buffalo Bills,Las Vegas Raiders,30,23
+60,4,Philadelphia Eagles,San Francisco 49ers,25,20
+61,4,Kansas City Chiefs,New England Patriots,26,10
+62,4,Green Bay Packers,Atlanta Falcons,30,16
+63,5,Chicago Bears,Tampa Bay Buccaneers,20,19
+64,5,Carolina Panthers,Atlanta Falcons,23,16
+65,5,Baltimore Ravens,Cincinnati Bengals,27,3
+66,5,Arizona Cardinals,New York Jets,30,10
+67,5,Houston Texans,Jacksonville Jaguars,30,14
+68,5,Las Vegas Raiders,Kansas City Chiefs,40,32
+69,5,Pittsburgh Steelers,Philadelphia Eagles,38,29
+70,5,Los Angeles Rams,Washington Football Team,30,10
+71,5,Miami Dolphins,San Francisco 49ers,43,17
+72,5,Cleveland Browns,Indianapolis Colts,32,23
+73,5,Dallas Cowboys,New York Giants,37,34
+74,5,Seattle Seahawks,Minnesota Vikings,27,26
+75,5,New Orleans Saints,Los Angeles Chargers,30,27
+76,5,Tennessee Titans,Buffalo Bills,42,16
+77,6,Denver Broncos,New England Patriots,18,12
+78,6,Detroit Lions,Jacksonville Jaguars,34,16
+79,6,Atlanta Falcons,Minnesota Vikings,40,23
+80,6,Chicago Bears,Carolina Panthers,23,16
+81,6,Indianapolis Colts,Cincinnati Bengals,31,27
+82,6,Pittsburgh Steelers,Cleveland Browns,38,7
+83,6,Tennessee Titans,Houston Texans,42,36
+84,6,New York Giants,Washington Football Team,20,19
+85,6,Baltimore Ravens,Philadelphia Eagles,30,28
+86,6,Miami Dolphins,New York Jets,24,0
+87,6,Tampa Bay Buccaneers,Green Bay Packers,38,10
+88,6,San Francisco 49ers,Los Angeles Rams,24,16
+89,6,Kansas City Chiefs,Buffalo Bills,26,17
+90,6,Arizona Cardinals,Dallas Cowboys,38,10
+91,7,Philadelphia Eagles,New York Giants,22,21
+92,7,Green Bay Packers,Houston Texans,35,20
+93,7,Pittsburgh Steelers,Tennessee Titans,27,24
+94,7,Detroit Lions,Atlanta Falcons,23,22
+95,7,Buffalo Bills,New York Jets,18,10
+96,7,New Orleans Saints,Carolina Panthers,27,24
+97,7,Cleveland Browns,Cincinnati Bengals,37,34
+98,7,Washington Football Team,Dallas Cowboys,25,3
+99,7,Tampa Bay Buccaneers,Las Vegas Raiders,45,20
+100,7,Kansas City Chiefs,Denver Broncos,43,16
+101,7,San Francisco 49ers,New England Patriots,33,6
+102,7,Los Angeles Chargers,Jacksonville Jaguars,39,29
+103,7,Arizona Cardinals,Seattle Seahawks,37,34
+104,7,Los Angeles Rams,Chicago Bears,24,10
+105,8,Atlanta Falcons,Carolina Panthers,25,17
+106,8,Indianapolis Colts,Detroit Lions,41,21
+107,8,Minnesota Vikings,Green Bay Packers,28,22
+108,8,Miami Dolphins,Los Angeles Rams,28,17
+109,8,Pittsburgh Steelers,Baltimore Ravens,28,24
+110,8,Buffalo Bills,New England Patriots,24,21
+111,8,Cincinnati Bengals,Tennessee Titans,31,20
+112,8,Las Vegas Raiders,Cleveland Browns,16,6
+113,8,Kansas City Chiefs,New York Jets,35,9
+114,8,Denver Broncos,Los Angeles Chargers,31,30
+115,8,Seattle Seahawks,San Francisco 49ers,37,27
+116,8,New Orleans Saints,Chicago Bears,26,23
+117,8,Philadelphia Eagles,Dallas Cowboys,23,9
+118,8,Tampa Bay Buccaneers,New York Giants,25,23
+119,9,Green Bay Packers,San Francisco 49ers,34,17
+120,9,Baltimore Ravens,Indianapolis Colts,24,10
+121,9,Minnesota Vikings,Detroit Lions,34,20
+122,9,Houston Texans,Jacksonville Jaguars,27,25
+123,9,Atlanta Falcons,Denver Broncos,34,27
+124,9,Buffalo Bills,Seattle Seahawks,44,34
+125,9,Kansas City Chiefs,Carolina Panthers,33,31
+126,9,Tennessee Titans,Chicago Bears,24,17
+127,9,New York Giants,Washington Football Team,23,20
+128,9,Las Vegas Raiders,Los Angeles Chargers,31,26
+129,9,Miami Dolphins,Arizona Cardinals,34,31
+130,9,Pittsburgh Steelers,Dallas Cowboys,24,19
+131,9,New Orleans Saints,Tampa Bay Buccaneers,38,3
+132,9,New England Patriots,New York Jets,30,27
+133,10,Indianapolis Colts,Tennessee Titans,34,17
+134,10,Cleveland Browns,Houston Texans,10,7
+135,10,Detroit Lions,Washington Football Team,30,27
+136,10,Green Bay Packers,Jacksonville Jaguars,24,20
+137,10,Tampa Bay Buccaneers,Carolina Panthers,46,23
+138,10,New York Giants,Philadelphia Eagles,27,17
+139,10,Las Vegas Raiders,Denver Broncos,37,12
+140,10,Miami Dolphins,Los Angeles Chargers,29,21
+141,10,Arizona Cardinals,Buffalo Bills,32,30
+142,10,Pittsburgh Steelers,Cincinnati Bengals,36,10
+143,10,New Orleans Saints,San Francisco 49ers,27,13
+144,10,Los Angeles Rams,Seattle Seahawks,23,16
+145,10,New England Patriots,Baltimore Ravens,23,17
+146,10,Minnesota Vikings,Chicago Bears,19,13
+147,11,Seattle Seahawks,Arizona Cardinals,28,21
+148,11,New Orleans Saints,Atlanta Falcons,24,9
+149,11,Washington Football Team,Cincinnati Bengals,20,9
+150,11,Cleveland Browns,Philadelphia Eagles,22,17
+151,11,Houston Texans,New England Patriots,27,20
+152,11,Pittsburgh Steelers,Jacksonville Jaguars,27,3
+153,11,Tennessee Titans,Baltimore Ravens,30,24
+154,11,Carolina Panthers,Detroit Lions,20,0
+155,11,Denver Broncos,Miami Dolphins,20,13
+156,11,Los Angeles Chargers,New York Jets,34,28
+157,11,Indianapolis Colts,Green Bay Packers,34,31
+158,11,Dallas Cowboys,Minnesota Vikings,31,28
+159,11,Kansas City Chiefs,Las Vegas Raiders,35,31
+160,11,Los Angeles Rams,Tampa Bay Buccaneers,27,24
+161,12,Houston Texans,Detroit Lions,41,25
+162,12,Washington Football Team,Dallas Cowboys,41,16
+163,12,Atlanta Falcons,Las Vegas Raiders,43,6
+164,12,Buffalo Bills,Los Angeles Chargers,27,17
+165,12,New York Giants,Cincinnati Bengals,19,17
+166,12,Cleveland Browns,Jacksonville Jaguars,27,25
+167,12,Tennessee Titans,Indianapolis Colts,45,26
+168,12,New England Patriots,Arizona Cardinals,20,17
+169,12,Miami Dolphins,New York Jets,20,3
+170,12,Minnesota Vikings,Carolina Panthers,28,27
+171,12,New Orleans Saints,Denver Broncos,31,3
+172,12,San Francisco 49ers,Los Angeles Rams,23,20
+173,12,Kansas City Chiefs,Tampa Bay Buccaneers,27,24
+174,12,Green Bay Packers,Chicago Bears,41,25
+175,12,Seattle Seahawks,Philadelphia Eagles,23,17
+176,12,Pittsburgh Steelers,Baltimore Ravens,19,14
+177,13,New Orleans Saints,Atlanta Falcons,21,16
+178,13,Detroit Lions,Chicago Bears,34,30
+179,13,Miami Dolphins,Cincinnati Bengals,19,7
+180,13,Cleveland Browns,Tennessee Titans,41,35
+181,13,Indianapolis Colts,Houston Texans,26,20
+182,13,Minnesota Vikings,Jacksonville Jaguars,27,24
+183,13,Las Vegas Raiders,New York Jets,31,28
+184,13,Los Angeles Rams,Arizona Cardinals,38,28
+185,13,New York Giants,Seattle Seahawks,17,12
+186,13,Green Bay Packers,Philadelphia Eagles,30,16
+187,13,New England Patriots,Los Angeles Chargers,45,0
+188,13,Kansas City Chiefs,Denver Broncos,22,16
+189,13,Washington Football Team,Pittsburgh Steelers,23,17
+190,13,Buffalo Bills,San Francisco 49ers,34,24
+191,13,Baltimore Ravens,Dallas Cowboys,34,17
+192,14,Los Angeles Rams,New England Patriots,24,3
+193,14,Denver Broncos,Carolina Panthers,32,27
+194,14,Chicago Bears,Houston Texans,36,7
+195,14,Dallas Cowboys,Cincinnati Bengals,30,7
+196,14,Arizona Cardinals,New York Giants,26,7
+197,14,Tennessee Titans,Jacksonville Jaguars,31,10
+198,14,Kansas City Chiefs,Miami Dolphins,33,27
+199,14,Tampa Bay Buccaneers,Minnesota Vikings,26,14
+200,14,Indianapolis Colts,Las Vegas Raiders,44,27
+201,14,Seattle Seahawks,New York Jets,40,3
+202,14,Los Angeles Chargers,Atlanta Falcons,20,17
+203,14,Green Bay Packers,Detroit Lions,31,24
+204,14,Philadelphia Eagles,New Orleans Saints,24,21
+205,14,Washington Football Team,San Francisco 49ers,23,15
+206,14,Buffalo Bills,Pittsburgh Steelers,26,15
+207,14,Baltimore Ravens,Cleveland Browns,47,42
+208,15,Los Angeles Chargers,Las Vegas Raiders,30,27
+209,15,Buffalo Bills,Denver Broncos,48,19
+210,15,Green Bay Packers,Carolina Panthers,24,16
+211,15,Tampa Bay Buccaneers,Atlanta Falcons,31,27
+212,15,Chicago Bears,Minnesota Vikings,33,27
+213,15,Indianapolis Colts,Houston Texans,27,20
+214,15,Dallas Cowboys,San Francisco 49ers,41,33
+215,15,Tennessee Titans,Detroit Lions,46,25
+216,15,Baltimore Ravens,Jacksonville Jaguars,40,14
+217,15,Miami Dolphins,New England Patriots,22,12
+218,15,Seattle Seahawks,Washington Football Team,20,15
+219,15,Arizona Cardinals,Philadelphia Eagles,33,26
+220,15,New York Jets,Los Angeles Rams,23,20
+221,15,Kansas City Chiefs,New Orleans Saints,32,29
+222,15,Cleveland Browns,New York Giants,20,6
+223,15,Cincinnati Bengals,Pittsburgh Steelers,27,17
+224,16,New Orleans Saints,Minnesota Vikings,52,33
+225,16,Tampa Bay Buccaneers,Detroit Lions,47,7
+226,16,San Francisco 49ers,Arizona Cardinals,20,12
+227,16,Miami Dolphins,Las Vegas Raiders,26,25
+228,16,Kansas City Chiefs,Atlanta Falcons,17,14
+229,16,Chicago Bears,Jacksonville Jaguars,41,17
+230,16,Cincinnati Bengals,Houston Texans,37,31
+231,16,New York Jets,Cleveland Browns,23,16
+232,16,Pittsburgh Steelers,Indianapolis Colts,28,24
+233,16,Baltimore Ravens,New York Giants,27,13
+234,16,Carolina Panthers,Washington Football Team,20,13
+235,16,Los Angeles Chargers,Denver Broncos,19,16
+236,16,Dallas Cowboys,Philadelphia Eagles,37,17
+237,16,Seattle Seahawks,Los Angeles Rams,20,9
+238,16,Green Bay Packers,Tennessee Titans,40,14
+239,16,Buffalo Bills,New England Patriots,38,9
+240,17,Tampa Bay Buccaneers,Atlanta Falcons,44,27
+241,17,Buffalo Bills,Miami Dolphins,56,26
+242,17,Baltimore Ravens,Cincinnati Bengals,38,3
+243,17,Cleveland Browns,Pittsburgh Steelers,24,22
+244,17,New York Giants,Dallas Cowboys,23,19
+245,17,Minnesota Vikings,Detroit Lions,37,35
+246,17,New England Patriots,New York Jets,28,14
+247,17,New Orleans Saints,Carolina Panthers,33,7
+248,17,Green Bay Packers,Chicago Bears,35,16
+249,17,Indianapolis Colts,Jacksonville Jaguars,28,14
+250,17,Los Angeles Rams,Arizona Cardinals,18,7
+251,17,Las Vegas Raiders,Denver Broncos,32,31
+252,17,Tennessee Titans,Houston Texans,41,38
+253,17,Los Angeles Chargers,Kansas City Chiefs,38,21
+254,17,Seattle Seahawks,San Francisco 49ers,26,23
+255,17,Washington Football Team,Philadelphia Eagles,20,14
+256,WildCard,Buffalo Bills,Indianapolis Colts,27,24
+257,WildCard,Los Angeles Rams,Seattle Seahawks,30,20
+258,WildCard,Tampa Bay Buccaneers,Washington Football Team,31,23
+259,WildCard,Baltimore Ravens,Tennessee Titans,20,13
+260,WildCard,New Orleans Saints,Chicago Bears,21,9
+261,WildCard,Cleveland Browns,Pittsburgh Steelers,48,37
+262,Division,Green Bay Packers,Los Angeles Rams,32,18
+263,Division,Buffalo Bills,Baltimore Ravens,17,3
+264,Division,Kansas City Chiefs,Cleveland Browns,22,17
+265,Division,Tampa Bay Buccaneers,New Orleans Saints,30,20
+266,ConfChamp,Tampa Bay Buccaneers,Green Bay Packers,31,26
+267,ConfChamp,Kansas City Chiefs,Buffalo Bills,38,24
+268,SuperBowl,Tampa Bay Buccaneers,Kansas City Chiefs,31,9

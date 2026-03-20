@@ -1,0 +1,13 @@
+Team,Playoff_Wins,Playoff_Losses,Playoff_Games,Deepest_Round,First_Playoff_Round,First_Playoff_Score,Bye?,Abbreviation,Year,Rested_3+,Rested_QB,Double_Bye
+New Orleans Saints,3,0,3,SuperBowl,Division,45-14,Y,NO,2009,N,N,N
+Indianapolis Colts,2,1,3,SuperBowl,Division,20-3,Y,IND,2009,N,N,N
+New York Jets,2,1,3,ConfChamp,WildCard,24-14,N,NYJ,2009,N,N,N
+Arizona Cardinals,1,1,2,Division,WildCard,51-45,N,ARI,2009,N,N,N
+Baltimore Ravens,1,1,2,Division,WildCard,33-14,N,BAL,2009,N,N,N
+Dallas Cowboys,1,1,2,Division,WildCard,34-14,N,DAL,2009,N,N,N
+Minnesota Vikings,1,1,2,ConfChamp,Division,34-3,Y,MIN,2009,N,N,N
+Cincinnati Bengals,0,1,1,WildCard,WildCard,14-24,N,CIN,2009,N,N,N
+Green Bay Packers,0,1,1,WildCard,WildCard,45-51,N,GB,2009,N,N,N
+New England Patriots,0,1,1,WildCard,WildCard,14-33,N,NE,2009,N,N,N
+Philadelphia Eagles,0,1,1,WildCard,WildCard,14-34,N,PHI,2009,N,N,N
+San Diego Chargers,0,1,1,Division,Division,14-17,Y,SD,2009,N,N,N

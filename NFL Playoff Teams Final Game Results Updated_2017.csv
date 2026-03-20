@@ -1,0 +1,13 @@
+Team,Playoff_Wins,Playoff_Losses,Playoff_Games,Deepest_Round,First_Playoff_Round,First_Playoff_Score,Bye?,Abbreviation,Year,Rested_3+,Rested_QB,Double_Bye
+Philadelphia Eagles,3,0,3,SuperBowl,Division,15-10,Y,PHI,2017,N,N,N
+Jacksonville Jaguars,2,1,3,ConfChamp,WildCard,10-3,N,JAX,2017,N,N,N
+New England Patriots,2,1,3,SuperBowl,Division,35-14,Y,NE,2017,N,N,N
+Atlanta Falcons,1,1,2,Division,WildCard,26-13,N,ATL,2017,N,N,N
+Minnesota Vikings,1,1,2,ConfChamp,Division,29-24,Y,MIN,2017,N,N,N
+New Orleans Saints,1,1,2,Division,WildCard,31-26,N,NO,2017,N,N,N
+Tennessee Titans,1,1,2,Division,WildCard,22-21,N,TEN,2017,N,N,N
+Buffalo Bills,0,1,1,WildCard,WildCard,3-10,N,BUF,2017,N,N,N
+Carolina Panthers,0,1,1,WildCard,WildCard,26-31,N,CAR,2017,N,N,N
+Kansas City Chiefs,0,1,1,WildCard,WildCard,21-22,N,KC,2017,N,N,N
+Los Angeles Rams,0,1,1,WildCard,WildCard,13-26,N,LAR,2017,N,N,N
+Pittsburgh Steelers,0,1,1,Division,Division,42-45,Y,PIT,2017,N,N,N

@@ -1,0 +1,15 @@
+Team,Playoff_Wins,Playoff_Losses,Playoff_Games,Deepest_Round,First_Playoff_Round,First_Playoff_Score,Bye?,Abbreviation,Year,Rested_3+,Rested_QB,Double_Bye
+Kansas City Chiefs,4,0,4,SuperBowl,WildCard,26-7,N,KC,2023,Y,Y,N
+Detroit Lions,2,1,3,ConfChamp,WildCard,24-23,N,DET,2023,Y,N,N
+San Francisco 49ers,2,1,3,SuperBowl,Division,24-21,Y,SF,2023,Y,Y,Y
+Baltimore Ravens,1,1,2,ConfChamp,Division,34-10,Y,BAL,2023,Y,Y,Y
+Buffalo Bills,1,1,2,Division,WildCard,31-17,N,BUF,2023,N,N,N
+Green Bay Packers,1,1,2,Division,WildCard,48-32,N,GB,2023,N,N,N
+Houston Texans,1,1,2,Division,WildCard,45-14,N,HOU,2023,Y,N,N
+Tampa Bay Buccaneers,1,1,2,Division,WildCard,32-9,N,TB,2023,N,N,N
+Cleveland Browns,0,1,1,WildCard,WildCard,14-45,N,CLE,2023,Y,N,N
+Dallas Cowboys,0,1,1,WildCard,WildCard,32-48,N,DAL,2023,N,N,N
+Los Angeles Rams,0,1,1,WildCard,WildCard,23-24,N,LA,2023,Y,Y,N
+Miami Dolphins,0,1,1,WildCard,WildCard,7-26,N,MIA,2023,N,N,N
+Philadelphia Eagles,0,1,1,WildCard,WildCard,9-32,N,PHI,2023,Y,N,N
+Pittsburgh Steelers,0,1,1,WildCard,WildCard,17-31,N,PIT,2023,N,N,N
