@@ -1,0 +1,89 @@
+Team,Final Round,Result,Year,Abbreviation,Rested_3+,SuperBowlWin,PlayoffSuccessScore
+Tennessee Titans,Division,Loss,2000,TEN,N,0,1
+Oakland Raiders,ConfChamp,Loss,2000,OAK,N,0,2
+New York Giants,SuperBowl,Loss,2000,NYG,N,0,3
+Minnesota Vikings,ConfChamp,Loss,2000,MIN,N,0,2
+Pittsburgh Steelers,ConfChamp,Loss,2001,PIT,N,0,2
+New England Patriots,SuperBowl,Win,2001,NE,N,1,4
+St. Louis Rams,SuperBowl,Loss,2001,STL,N,0,3
+Chicago Bears,Division,Loss,2001,CHI,N,0,1
+Tennessee Titans,ConfChamp,Loss,2002,TEN,N,0,2
+Philadelphia Eagles,ConfChamp,Loss,2002,PHI,N,0,2
+Oakland Raiders,SuperBowl,Loss,2002,OAK,N,0,3
+Tampa Bay Buccaneers,SuperBowl,Win,2002,TB,N,1,4
+Kansas City Chiefs,Division,Loss,2003,KC,N,0,1
+New England Patriots,SuperBowl,Win,2003,NE,N,1,4
+St. Louis Rams,Division,Loss,2003,STL,N,0,1
+Philadelphia Eagles,ConfChamp,Loss,2003,PHI,N,0,2
+Philadelphia Eagles,SuperBowl,Loss,2004,PHI,N,0,3
+New England Patriots,SuperBowl,Win,2004,NE,N,1,4
+Atlanta Falcons,ConfChamp,Loss,2004,ATL,N,0,2
+Pittsburgh Steelers,ConfChamp,Loss,2004,PIT,N,0,2
+Denver Broncos,ConfChamp,Loss,2005,DEN,N,0,2
+Indianapolis Colts,Division,Loss,2005,IND,N,0,1
+Seattle Seahawks,SuperBowl,Loss,2005,SEA,N,0,3
+Chicago Bears,Division,Loss,2005,CHI,N,0,1
+San Diego Chargers,Division,Loss,2006,SD,N,0,1
+New Orleans Saints,ConfChamp,Loss,2006,NO,N,0,2
+Baltimore Ravens,Division,Loss,2006,BAL,N,0,1
+Chicago Bears,SuperBowl,Loss,2006,CHI,N,0,3
+New England Patriots,SuperBowl,Loss,2007,NE,N,0,3
+Dallas Cowboys,Division,Loss,2007,DAL,N,0,1
+Indianapolis Colts,Division,Loss,2007,IND,N,0,1
+Green Bay Packers,ConfChamp,Loss,2007,GB,N,0,2
+Tennessee Titans,Division,Loss,2008,TEN,N,0,1
+New York Giants,Division,Loss,2008,NYG,N,0,1
+Carolina Panthers,Division,Loss,2008,CAR,N,0,1
+Pittsburgh Steelers,SuperBowl,Win,2008,PIT,N,1,4
+Indianapolis Colts,SuperBowl,Loss,2009,IND,N,0,3
+New Orleans Saints,SuperBowl,Win,2009,NO,N,1,4
+San Diego Chargers,Division,Loss,2009,SD,N,0,1
+Minnesota Vikings,ConfChamp,Loss,2009,MIN,N,0,2
+Pittsburgh Steelers,SuperBowl,Loss,2010,PIT,N,0,3
+New England Patriots,Division,Loss,2010,NE,N,0,1
+Atlanta Falcons,Division,Loss,2010,ATL,N,0,1
+Chicago Bears,ConfChamp,Loss,2010,CHI,N,0,2
+New England Patriots,SuperBowl,Loss,2011,NE,N,0,3
+San Francisco 49ers,ConfChamp,Loss,2011,SF,N,0,2
+Baltimore Ravens,ConfChamp,Loss,2011,BAL,N,0,2
+Green Bay Packers,Division,Loss,2011,GB,N,0,1
+New England Patriots,ConfChamp,Loss,2012,NE,N,0,2
+Atlanta Falcons,ConfChamp,Loss,2012,ATL,N,0,2
+San Francisco 49ers,SuperBowl,Loss,2012,SF,N,0,3
+Denver Broncos,Division,Loss,2012,DEN,N,0,1
+New England Patriots,ConfChamp,Loss,2013,NE,N,0,2
+Seattle Seahawks,SuperBowl,Win,2013,SEA,N,1,4
+Carolina Panthers,Division,Loss,2013,CAR,N,0,1
+Denver Broncos,SuperBowl,Loss,2013,DEN,N,0,3
+New England Patriots,SuperBowl,Win,2014,NE,N,1,4
+Seattle Seahawks,SuperBowl,Loss,2014,SEA,N,0,3
+Denver Broncos,Division,Loss,2014,DEN,N,0,1
+Green Bay Packers,ConfChamp,Loss,2014,GB,N,0,2
+New England Patriots,ConfChamp,Loss,2015,NE,N,0,2
+Arizona Cardinals,ConfChamp,Loss,2015,ARI,N,0,2
+Carolina Panthers,SuperBowl,Loss,2015,CAR,N,0,3
+Denver Broncos,SuperBowl,Win,2015,DEN,N,1,4
+Kansas City Chiefs,Division,Loss,2016,KC,N,0,1
+New England Patriots,SuperBowl,Win,2016,NE,N,1,4
+Atlanta Falcons,SuperBowl,Loss,2016,ATL,N,0,3
+Dallas Cowboys,Division,Loss,2016,DAL,N,0,1
+Philadelphia Eagles,SuperBowl,Win,2017,PHI,N,1,4
+New England Patriots,SuperBowl,Loss,2017,NE,N,0,3
+Pittsburgh Steelers,Division,Loss,2017,PIT,N,0,1
+Minnesota Vikings,ConfChamp,Loss,2017,MIN,N,0,2
+Kansas City Chiefs,ConfChamp,Loss,2018,KC,N,0,2
+New England Patriots,SuperBowl,Win,2018,NE,N,1,4
+New Orleans Saints,ConfChamp,Loss,2018,NO,N,0,2
+Los Angeles Rams,SuperBowl,Loss,2018,LAR,N,0,3
+Kansas City Chiefs,SuperBowl,Win,2019,KC,N,1,4
+San Francisco 49ers,SuperBowl,Loss,2019,SF,N,0,3
+Baltimore Ravens,Division,Loss,2019,BAL,Y,0,1
+Green Bay Packers,ConfChamp,Loss,2019,GB,N,0,2
+Kansas City Chiefs,SuperBowl,Loss,2020,KC,Y,0,3
+Green Bay Packers,ConfChamp,Loss,2020,GB,N,0,2
+Tennessee Titans,Division,Loss,2021,TEN,N,0,1
+Green Bay Packers,Division,Loss,2021,GB,Y,0,1
+Kansas City Chiefs,SuperBowl,Win,2022,KC,N,1,4
+Philadelphia Eagles,SuperBowl,Loss,2022,PHI,N,0,3
+San Francisco 49ers,SuperBowl,Loss,2023,SF,Y,0,3
+Baltimore Ravens,ConfChamp,Loss,2023,BAL,Y,0,2

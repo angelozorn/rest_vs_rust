@@ -1,0 +1,75 @@
+season,team,new_injuries,new_injury_count
+2009.0,CIN,['Pat Sims'],1
+2010.0,ATL,['Brian Williams'],1
+2010.0,NE,['Myron Pryor'],1
+2010.0,NO,"['Tony Hargrove', 'Danny Clark', 'Jimmy Graham', 'Malcolm Jenkins']",4
+2011.0,DEN,['Spencer Larsen'],1
+2011.0,DET,['Chris Harris'],1
+2011.0,GB,['Rob Francois'],1
+2011.0,NO,['Jonathan Casillas'],1
+2011.0,PIT,['Cortez Allen'],1
+2012.0,BAL,['Jah Reid'],1
+2012.0,CIN,['Chris Crocker'],1
+2012.0,GB,"['Jerel Worthy', 'Jarrett Boykin']",2
+2012.0,HOU,['Antoine Caldwell'],1
+2012.0,IND,['Joe Reitz'],1
+2012.0,MIN,['Tyrone McKenzie'],1
+2012.0,SEA,['Byron Maxwell'],1
+2013.0,IND,['Darrius Heyward-Bey'],1
+2013.0,KC,['Eric Fisher'],1
+2013.0,NE,['Aaron Dobson'],1
+2013.0,NO,['Pierre Thomas'],1
+2013.0,SEA,['Jordan Hill'],1
+2014.0,BAL,"['Timmy Jernigan', 'Arthur Brown']",2
+2014.0,CAR,['Thomas DeCoud'],1
+2014.0,CIN,"['Dane Sanzenbacher', 'A.J. Green']",2
+2014.0,DEN,['Quanterus Smith'],1
+2014.0,DET,['Larry Warford'],1
+2014.0,IND,"['A.Q. Shipley', 'Hugh Thornton']",2
+2014.0,PIT,"[""Le'Veon Bell""]",1
+2014.0,SEA,['Jeron Johnson'],1
+2015.0,CIN,['Brandon Thompson'],1
+2015.0,GB,['Sam Shields'],1
+2015.0,KC,['Mitch Morse'],1
+2015.0,MIN,['Kenrick Ellis'],1
+2015.0,NE,"[""Tre' Jackson""]",1
+2015.0,PIT,['DeAngelo Williams'],1
+2016.0,GB,['Quinten Rollins'],1
+2016.0,HOU,['Tom Savage'],1
+2016.0,NYG,['Owamagbe Odighizuwa'],1
+2016.0,OAK,"['Nate Allen', 'Donald Penn']",2
+2016.0,PIT,"['Ricardo Mathews', 'Anthony Chickillo']",2
+2016.0,SEA,['Tony McDaniel'],1
+2017.0,KC,['Rakeem Nunez-Roches'],1
+2017.0,LA,['Mike Thomas'],1
+2017.0,NO,['Brandon Coleman'],1
+2018.0,DAL,"[""Xavier Su'a-Filo""]",1
+2018.0,IND,"['Tyquan Lewis', 'J.J. Wilcox', 'Ryan Grant']",3
+2018.0,KC,"[""Dorian O'Daniel""]",1
+2018.0,LAC,"['Brandon Mebane', 'Jatavis Brown']",2
+2018.0,NO,['Simmie Cobbs'],1
+2018.0,SEA,['Tre Madden'],1
+2019.0,MIN,"['Mike Hughes', 'Mackensie Alexander']",2
+2019.0,NO,['Zach Line'],1
+2019.0,SEA,['Mychal Kendricks'],1
+2020.0,KC,['Willie Gay'],1
+2020.0,LA,"['Terrell Lewis', 'John Wolford']",2
+2020.0,NO,"['Nick Easton', 'Trey Hendrickson']",2
+2021.0,CIN,['Josh Tupou'],1
+2021.0,DAL,['Keanu Neal'],1
+2021.0,GB,['Marquez Valdes-Scantling'],1
+2021.0,LA,"['Taylor Rapp', 'Buddy Howell']",2
+2021.0,TB,['Cyril Grayson'],1
+2022.0,BAL,"['Tylan Wallace', 'Trystan Colon', 'Brandon Stephens']",3
+2022.0,CIN,['Alex Cappa'],1
+2022.0,DAL,['Trayvon Mullen'],1
+2022.0,KC,['Mecole Hardman'],1
+2022.0,MIA,"['Liam Eichenberg', 'Raheem Mostert']",2
+2022.0,TB,"['Nick Leverett', 'Kyle Rudolph']",2
+2023.0,BUF,"['Taylor Rapp', 'Gabe Davis']",2
+2023.0,CLE,"['Cedric Tillman', 'Grant Delpit']",2
+2023.0,DET,"['James Mitchell', 'Jerry Jacobs', 'Kalif Raymond']",3
+2023.0,HOU,['Jerry Hughes'],1
+2023.0,KC,['Wanya Morris'],1
+2023.0,PHI,"['A.J. Brown', 'Sydney Brown']",2
+2023.0,PIT,['T.J. Watt'],1

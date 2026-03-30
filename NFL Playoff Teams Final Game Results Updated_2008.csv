@@ -1,0 +1,13 @@
+Team,Playoff_Wins,Playoff_Losses,Playoff_Games,Deepest_Round,First_Playoff_Round,First_Playoff_Score,Bye?,Abbreviation,Year,Rested_3+,Rested_QB,Double_Bye
+Pittsburgh Steelers,3,0,3,SuperBowl,Division,35-24,Y,PIT,2008,N,N,N
+Arizona Cardinals,3,1,4,SuperBowl,WildCard,30-24,N,ARI,2008,N,N,N
+Baltimore Ravens,2,1,3,ConfChamp,WildCard,27-9,N,BAL,2008,N,N,N
+Philadelphia Eagles,2,1,3,ConfChamp,WildCard,26-14,N,PHI,2008,N,N,N
+San Diego Chargers,1,1,2,Division,WildCard,23-17,N,SD,2008,N,N,N
+Atlanta Falcons,0,1,1,WildCard,WildCard,24-30,N,ATL,2008,N,N,N
+Carolina Panthers,0,1,1,Division,Division,13-33,Y,CAR,2008,N,N,N
+Indianapolis Colts,0,1,1,WildCard,WildCard,17-23,N,IND,2008,N,N,N
+Miami Dolphins,0,1,1,WildCard,WildCard,9-27,N,MIA,2008,N,N,N
+Minnesota Vikings,0,1,1,WildCard,WildCard,14-26,N,MIN,2008,N,N,N
+New York Giants,0,1,1,Division,Division,11-23,Y,NYG,2008,N,N,N
+Tennessee Titans,0,1,1,Division,Division,10-13,Y,TEN,2008,N,N,N

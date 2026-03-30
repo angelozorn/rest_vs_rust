@@ -1,0 +1,15 @@
+Team,Playoff_Wins,Playoff_Losses,Playoff_Games,Deepest_Round,First_Playoff_Round,First_Playoff_Score,Bye?,Abbreviation,Year,Rested_3+,Rested_QB,Double_Bye
+Tampa Bay Buccaneers,4,0,4,SuperBowl,WildCard,31-23,N,TB,2020,N,N,N
+Buffalo Bills,2,1,3,ConfChamp,WildCard,27-24,N,BUF,2020,Y,N,N
+Kansas City Chiefs,2,1,3,SuperBowl,Division,22-17,Y,KC,2020,Y,Y,Y
+Baltimore Ravens,1,1,2,Division,WildCard,20-13,N,BAL,2020,Y,N,N
+Cleveland Browns,1,1,2,Division,WildCard,48-37,N,CLE,2020,Y,N,N
+Green Bay Packers,1,1,2,ConfChamp,Division,32-18,Y,GB,2020,N,N,N
+Los Angeles Rams,1,1,2,Division,WildCard,30-20,N,LAR,2020,N,N,N
+New Orleans Saints,1,1,2,Division,WildCard,21-9,N,NO,2020,Y,N,N
+Chicago Bears,0,1,1,WildCard,WildCard,9-21,N,CHI,2020,N,N,N
+Indianapolis Colts,0,1,1,WildCard,WildCard,24-27,N,IND,2020,N,N,N
+Pittsburgh Steelers,0,1,1,WildCard,WildCard,37-48,N,PIT,2020,Y,Y,N
+Seattle Seahawks,0,1,1,WildCard,WildCard,20-30,N,SEA,2020,Y,N,N
+Tennessee Titans,0,1,1,WildCard,WildCard,13-20,N,TEN,2020,N,N,N
+Washington Football Team,0,1,1,WildCard,WildCard,23-31,N,WAS,2020,N,N,N
